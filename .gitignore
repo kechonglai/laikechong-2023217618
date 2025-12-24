@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+
+# Data and models
+exp3/mnist_data/
+exp3/mnist_softmax_model*.npz
+exp4/models/
+
+# Images and results (可根据需要决定是否排除)
+# 如果老师希望看到结果图片，可以注释掉下面这行
+# results_*/
+
+*.gz
